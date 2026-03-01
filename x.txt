@@ -1,0 +1,7 @@
+{
+  "exactCenters" : [ 2, 3 ],
+  "exactEccentricity" : 3,
+  "treeCenters" : [ 2, 3 ],
+  "treeEccentricity" : 3,
+  "treeModeUsed" : true
+}
